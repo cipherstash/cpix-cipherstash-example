@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "rules": [
+    {
+      "index": 1,
+      "filter": "video=>1000kbps",
+      "scheme": "CENC",
+      "kid": "00000000000000000000000000000001",
+      "sealed_key": {
+        "iv": "11111111111111111111111111111111",
+        "key": "PLACEHOLDER_SEALED_KEY_1"
+      },
+      "iv": "22222222222222222222222222222222",
+      "pssh": {
+        "edef8ba979d64acea3c827dcd51d21ed": "AAAAWHBzc2gAAAAA7e+LqXnWSs6jw...",
+        "9a04f07998404286ab92e65be0885f95": "AAAAWHBzc2gAAAAAmgTweZhAQoarku..."
+      }
+    },
+    {
+      "index": 2,
+      "filter": "video=all,!>1000kbps",
+      "scheme": "CENC",
+      "kid": "00000000000000000000000000000002",
+      "sealed_key": {
+        "iv": "33333333333333333333333333333333",
+        "key": "PLACEHOLDER_SEALED_KEY_2"
+      },
+      "iv": "44444444444444444444444444444444",
+      "pssh": {
+        "edef8ba979d64acea3c827dcd51d21ed": "AAAAWHBzc2gAAAAA7e+LqXnWSs6jw...",
+        "9a04f07998404286ab92e65be0885f95": "AAAAWHBzc2gAAAAAmgTweZhAQoarku..."
+      }
+    },
+    {
+      "index": 3,
+      "filter": "audio=all",
+      "scheme": "CBCS",
+      "kid": "00000000000000000000000000000003",
+      "sealed_key": {
+        "iv": "55555555555555555555555555555555",
+        "key": "PLACEHOLDER_SEALED_KEY_3"
+      },
+      "iv": "66666666666666666666666666666666",
+      "pssh": {
+        "edef8ba979d64acea3c827dcd51d21ed": "AAAAWHBzc2gAAAAA7e+LqXnWSs6jw...",
+        "9a04f07998404286ab92e65be0885f95": "AAAAWHBzc2gAAAAAmgTweZhAQoarku..."
+      }
+    }
+  ]
+}

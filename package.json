@@ -1,0 +1,17 @@
+{
+  "name": "cpix-cipherstash-example",
+  "version": "0.0.0",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "protectjs-encrypt": "tsx ./src/index.ts",
+    "protectrs-decrypt": "cd rust-cenc && cargo run"
+  },
+  "dependencies": {
+    "@cipherstash/protect": "^9.5.0",
+    "@types/node": "^24.0.14",
+    "dotenv": "^17.2.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.8.3"
+  }
+}
